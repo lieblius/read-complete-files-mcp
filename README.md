@@ -24,7 +24,7 @@ Set limits to handle large files. Add these to your `~/.claude/settings.json`:
 {
   "env": {
     "MAX_MCP_OUTPUT_TOKENS": "500000",
-    "BASH_MAX_OUTPUT_LENGTH": "100000"
+    "BASH_MAX_OUTPUT_LENGTH": "100000",
     "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "100000"
   }
 }
